@@ -1,0 +1,21 @@
+import Definitions.Def_BirkhoffGlobalSection_EHSubcritical
+import Theorems.Thm_BirkhoffGlobalSection_eh_critical_form
+import Theorems.Thm_BirkhoffGlobalSection_eh_left_strictly_convex_of_critical_form
+
+
+
+namespace BirkhoffGlobalSection
+
+theorem eh_left_strictly_convex_of_half_le_aux (μ c : ℝ)
+    (hμhalf : 1 / 2 ≤ μ) (hμ1 : μ < 1) (hc : belowFirstCriticalValue μ c) :
+    ∀ y ∈ ehLeftEnergyComponent μ c, IsStrictlyConvexStarShapedAt (ehLeftHamiltonian μ c) y :=
+  eh_left_strictly_convex_of_critical_form eh_critical_form μ c hμhalf hμ1 hc
+
+end BirkhoffGlobalSection
+
+open BirkhoffGlobalSection
+
+theorem solution (μ c : ℝ)
+    (hμhalf : 1 / 2 ≤ μ) (hμ1 : μ < 1) (hc : belowFirstCriticalValue μ c) (hc1 : c < 14 / 5) :
+    ∀ y ∈ ehLeftEnergyComponent μ c, IsStrictlyConvexStarShapedAt (ehLeftHamiltonian μ c) y :=
+  BirkhoffGlobalSection.eh_left_strictly_convex_of_half_le_aux μ c hμhalf hμ1 hc

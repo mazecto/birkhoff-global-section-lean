@@ -1,0 +1,35 @@
+import Definitions.Def_FiniteEnergyPlane_SpanningDisk
+import Definitions.Def_FiniteEnergyPlane_ExpC1Close
+import Definitions.Def_FiniteEnergyPlane_GraphChart
+import Definitions.Def_FredholmBanach_Setting
+
+namespace FiniteEnergyPlane
+
+open MeasureTheory Metric Filter Topology
+open scoped ContDiff ENNReal NNReal Real
+
+/-- Hofer–Wysocki–Zehnder (1999), *Properties III*, § 11: the partial derivative `L` at `(p₀, 0)`, in
+the section variable, of the graph Cauchy–Riemann operator is onto up to an error controlled by the
+`L⁴` norm. Setting, family `p ↦ J p` and base disk `(p₀, Γ₀, u₀)` as in
+`graphDbarOp_contDiffOn_puncturedDisk`, and `Φ` a graph chart of width `c` around `(Γ₀, u₀)`.
+Then for some `C₁`, every `g ∈ cylW1p Γ₀` admits `v ∈ cylW2p Γ₀` with `‖L v - g‖ ≤ C₁ ‖g‖_{L⁴}`, where
+`‖g‖_{L⁴}` is the norm of the first component of the weighted 1-jet `g`. -/
+theorem exists_norm_graphDbarOp_section_sub_le_puncturedDisk (H : V 1 → ℝ)
+    (hH : IsStrictlyStarShapedLevel H) (e : ℂ → V 1) (ρ : ℝ) (he : IsEmbeddedDisk H e ρ) (z₀ : ℂ)
+    (hz₀ : HasNicelyEllipticPoint e z₀ ρ) (C : ℝ)
+    (hQ : ∀ Q : ReebOrbit H, Q.T ≤ C → Q.IsNondegenerate ∧ Q.IsCZAtLeast 3)
+    {Λ : Type} [NormedAddCommGroup Λ] [NormedSpace ℝ Λ] [CompleteSpace Λ]
+    [TopologicalSpace.SeparableSpace Λ] (J : Λ → V 1 → V 1 →L[ℝ] V 1) (δ : ℝ)
+    (hcomp : ∀ p : Λ, ‖p‖ < δ → IsCompatibleXiStructure H (J p))
+    (hsmooth : ContDiff ℝ ∞ (fun q : Λ × V 1 => J q.1 q.2))
+    (p₀ : Λ) (hp₀ : ‖p₀‖ < δ) (Γ₀ : Finset ℂ) (u₀ : ℂ → V 1) (hΓ₀ : Γ₀.Nonempty)
+    (hu₀ : IsDiskCurve H (J p₀) e z₀ (ball 0 ρ) Γ₀ u₀) (hemb₀ : IsEmbeddedOnDisk Γ₀ u₀)
+    (hpos₀ : 0 < dlambdaEnergy H (ball 0 1 \ Γ₀) u₀)
+    (hend₀ : ∀ z ∈ Γ₀, ∃ Q : ReebOrbit H, Q.T ≤ C ∧ IsNondegenerateEnd H u₀ (cylEndAt z) Q (-1))
+    (c : ℝ) (Φ : ℂ × ℂ → V 1) (hΦ : IsGraphChart H e ρ Γ₀ u₀ c Φ) :
+    ∃ C₁ : ℝ, ∀ g : cylW1p Γ₀, ∃ v : cylW2p Γ₀,
+      ‖(fderiv ℝ (graphDbarOp H J Φ Γ₀) ((p₀, 0) : Λ × cylW2p Γ₀)) (0, v) - g‖ ≤
+        C₁ * ‖(g : CylJet1 Γ₀).1‖ := by
+  sorry
+
+end FiniteEnergyPlane
