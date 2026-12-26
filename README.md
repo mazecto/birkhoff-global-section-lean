@@ -75,11 +75,12 @@ LEAN_NUM_THREADS=4 lake build
 lake env lean --run scripts/Check.lean
 ```
 
-The versions are pinned: Lean v4.33.1 and Mathlib `0df444a360eaa60ab8c11dca51a86af692955474`. A full build of the 2,102 proofs takes
-several hours; one proof can be built alone with `lake build Solutions.Sol_<name>`. The build prints one "declaration uses `sorry`"
-warning for each stub in `Theorems/`, and none for `Solutions/`. The heaviest proofs
-(`Sol_BirkhoffGlobalSection_positive_tangential_hessian_above_critical_range_*`) need about 5 GB of memory each: with 16 GB, build those with
-`LEAN_NUM_THREADS=2`, and the rest with 4.
+The versions are pinned: Lean v4.33.1 and Mathlib `0df444a360eaa60ab8c11dca51a86af692955474`. A full build takes several hours. On a machine
+with 16 GB of memory, some modules may fail with "out of memory": run the build again with `LEAN_NUM_THREADS=2`. Finished modules
+are kept.
+
+One proof can be built alone with `lake build Solutions.Sol_<name>`. The build prints one "declaration uses `sorry`" warning for each
+stub in `Theorems/`, and none for `Solutions/`.
 
 `Check.lean` reads the compiled files. For every theorem it checks that the type of `solution` is the statement in the stub, that the proof
 file uses no `sorry` and declares no axiom, that it does not redefine anything its statement depends on, and that the
