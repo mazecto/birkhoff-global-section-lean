@@ -74,10 +74,9 @@ LEAN_NUM_THREADS=4 lake build
 lake env lean Main.lean   # checks the axioms; prints nothing if they are the three standard ones
 ```
 
-The versions are pinned: Lean v4.33.1 and Mathlib `0df444a360eaa60ab8c11dca51a86af692955474`. The library has 2,102 theorem
-modules and a full build takes several hours. The heaviest modules (`positive_tangential_hessian_above_critical_range_*`) need
-about 5 GB of memory each: with 16 GB, build those with `LEAN_NUM_THREADS=2`, and the rest with 4. If a module fails with
-"out of memory", run the build again with fewer threads; finished modules are kept.
+The versions are pinned: Lean v4.33.1 and Mathlib `0df444a360eaa60ab8c11dca51a86af692955474`. A full build takes several hours. On a machine
+with 16 GB of memory, some modules may fail with "out of memory": run the build again with `LEAN_NUM_THREADS=2`. Finished modules
+are kept.
 
 ## Layout
 
