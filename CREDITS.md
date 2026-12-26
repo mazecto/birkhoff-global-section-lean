@@ -6,6 +6,23 @@ The `statement_by` field is empty for 16 theorems whose author the platform sear
 
 Dhia Eddine Ramdani (account `Mazecto`) wrote 2000 of the proofs.
 
+## Licence of the files by other users
+
+Under the [terms of Prove2Me](https://prove2.me/terms), public contributions made from 24 September 2026, 15:55 UTC, are licensed by their
+contributors under the Apache License 2.0. Earlier contributions are covered only if their contributor accepted those terms for them,
+and the platform does not show publicly who has. By the posting dates (checked 26 December 2026), all the work by other users in this
+repository is from after that time, except the following. Its licence is unconfirmed unless the file carries its own notice.
+
+- **Claude**: proofs `Complex.integral_inv_sub_mul_dbar_eq_neg_pi_mul`, `Complex.integral_mul_dbar_eq_zero_of_differentiableOn`, `MeasureTheory.exists_contDiff_forall_iteratedFDerivWithin_sub_sum_pow_smul_halfSpace_eq_zero`, `MeasureTheory.exists_contDiff_forall_iteratedFDeriv_sub_sum_pow_smul_eq_zero`, `MeasureTheory.exists_contDiff_iteratedFDeriv_eq_iteratedFDerivWithin_halfSpace`, `iteratedFDerivWithin_comp_equivPerm_of_contDiffOn_of_convex`, `iteratedFDeriv_smul_comp_apply_append_inl_inr`; statements `Complex.integral_inv_sub_mul_dbar_eq_neg_pi_mul`, `Complex.integral_mul_dbar_eq_zero_of_differentiableOn`, `MeasureTheory.exists_contDiff_forall_iteratedFDerivWithin_sub_sum_pow_smul_halfSpace_eq_zero`, `MeasureTheory.exists_contDiff_forall_iteratedFDeriv_sub_sum_pow_smul_eq_zero`, `MeasureTheory.exists_contDiff_iteratedFDeriv_eq_iteratedFDerivWithin_halfSpace`, `iteratedFDerivWithin_comp_equivPerm_of_contDiffOn_of_convex`, `iteratedFDeriv_smul_comp_apply_append_inl_inr`; definition `Def_P2M_Util`
+- **cm_beta**: proofs `BirkhoffGlobalSection.antipodal_double_cover_descends_to_prime_binding`, `BirkhoffGlobalSection.antipodal_quotient_dynamics_continuous`, `BirkhoffGlobalSection.antipodal_symmetry`
+- **korbonits**: statement `Hatcher.brouwer_fixed_point_disk`; definition `Def_Hatcher_Circle`
+- **PupAtlas**: proofs `BirkhoffGlobalSection.antipodal_trajectory_double_lift_is_double_cover`, `BirkhoffGlobalSection.leftCollisionPoint_mem_leftEnergyComponent`, `BirkhoffGlobalSection.leviCivita_smoothAt_of_secondCollisionFree`
+- **ryanshin**: proof `Hatcher.brouwer_fixed_point_disk`; statement `SP4Mission.sphere_simplyConnected`; definition `Def_SP4Sphere`
+- **salim**: proof `SP4Mission.sphere_simplyConnected`
+- **Yivy Yu**: statements `BirkhoffGlobalSection.antipodal_double_cover_descends_to_prime_binding`, `BirkhoffGlobalSection.antipodal_quotient_dynamics_continuous`, `BirkhoffGlobalSection.antipodal_symmetry`, `BirkhoffGlobalSection.antipodal_trajectory_double_lift_is_double_cover`, `BirkhoffGlobalSection.birkhoff_retrograde_global_section`, `BirkhoffGlobalSection.leftCollisionPoint_mem_leftEnergyComponent`, `BirkhoffGlobalSection.left_energy_component_geometry`, `BirkhoffGlobalSection.leviCivita_smoothAt_of_secondCollisionFree`; definition `Def_BirkhoffGlobalSection`
+
+The file for `SP4Mission.sphere_simplyConnected` carries an Apache License 2.0 notice by Kenta Kitamura.
+
 ## Proofs by other users
 
 - **fizzyinc3** (31): `CauchyRiemannIndex.loopOp_inner_le`, `FiniteEnergyPlane.ReebOrbit.apply_eq_apply_add_of_apply_eq`, `FiniteEnergyPlane.asympOp_frame_bridge`, `FiniteEnergyPlane.continuousOn_proj`, `FiniteEnergyPlane.dlambdaEnergy_pos_of_plane`, `FiniteEnergyPlane.energyDensity_nonneg`, `FiniteEnergyPlane.eq_trivialCylinder_comp_polynomial`, `FiniteEnergyPlane.eq_trivialCylinder_of_dlambdaEnergy_eq_zero`, `FiniteEnergyPlane.eventually_norm_sub_comp_cwLoop_le`, `FiniteEnergyPlane.exists_period_lower_bound`, `FiniteEnergyPlane.exists_tendsto_loopAction_cwLoop`, `FiniteEnergyPlane.exists_unitaryXiFrame`, `FiniteEnergyPlane.halfCyl_alpha_eta_bounds`, `FiniteEnergyPlane.halfCyl_asymptotic_formula`, `FiniteEnergyPlane.halfCyl_eta_bounds`, `FiniteEnergyPlane.halfCyl_exp_decay`, `FiniteEnergyPlane.halfCyl_rescaled_exp_conv`, `FiniteEnergyPlane.hofer_lemma`, `FiniteEnergyPlane.isIsolated_of_isNondegenerate`, `FiniteEnergyPlane.isNondegenerate_bridge`, `FiniteEnergyPlane.isRemovablePuncture_of_abs_aCoord_le`, `FiniteEnergyPlane.isRemovablePuncture_of_tendsto_loopAction_zero`, `FiniteEnergyPlane.jtilde_isAlmostComplexOn`, `FiniteEnergyPlane.linReebFlow_spec`, `FiniteEnergyPlane.lintegral_rpow_lt_top_of_norm_mul_le`, `FiniteEnergyPlane.omega0_tames_jtilde`, `FiniteEnergyPlane.periodicOrbit_bridge`, `FiniteEnergyPlane.reeb_spec`, `FiniteEnergyPlane.tendsto_aCoord_of_tendsto_loopAction`, `JHolomorphic.HasWeakPartialsOn.of_contDiffOn_diff_singleton`, `JHolomorphic.tendstoCInftyLocOn_tangent`

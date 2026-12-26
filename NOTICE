@@ -9,5 +9,9 @@ Files by other people:
 - The file for SP4Mission.sphere_simplyConnected is Copyright (c) 2026 Kenta Kitamura, Apache License 2.0, ported from
   https://github.com/KitaKen1/lean-eval-pi-succ-sphere-n-mulequiv-zmod-two.
 - The other proofs, statements and definitions listed in CREDITS.md under other Prove2Me users come from the public platform
-  https://prove2.me and remain credited to their authors. Those files carry no licence notice, and LICENSE does not claim to
-  license them.
+  https://prove2.me and remain the copyright of their authors. Those posted from 24 September 2026, 15:55 UTC, are licensed by
+  their authors under the Apache License, Version 2.0, by the terms of the platform (https://prove2.me/terms). The licence of
+  the earlier ones, listed in CREDITS.md, is unconfirmed, and LICENSE does not claim to license them.
+
+Changes: on the branch "linked", files from Prove2Me were modified. Each proof was merged with the file of its statement, and its
+helper declarations were made private.
