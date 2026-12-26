@@ -1,0 +1,91 @@
+/-
+Copyright 2026 Dhia Eddine Ramdani
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+-/
+
+import Mathlib
+import Theorems.Thm_BirkhoffGlobalSection_left_component_second_collision_separated
+import Definitions.Def_BirkhoffGlobalSection
+
+section
+
+
+open BirkhoffGlobalSection
+
+private theorem solution (μ c : ℝ)
+    (hμ0 : 0 < μ) (hμ1 : μ < 1)
+    (hc : belowFirstCriticalValue μ c) :
+    ∀ s ∈ closure (leftEnergyComponent μ c),
+      leviCivitaHamiltonian μ c s = 0 := by
+  obtain ⟨δ, hδ, hsep⟩ :=
+    left_component_second_collision_separated μ c hμ0 hμ1 hc
+  have hdcont : Continuous (fun t : Phase =>
+      Real.sqrt (secondCollisionDistanceSq t)) := by
+    dsimp [secondCollisionDistanceSq]
+    fun_prop
+  have hclosed : IsClosed {t : Phase |
+      δ ≤ Real.sqrt (secondCollisionDistanceSq t)} :=
+    isClosed_Ici.preimage hdcont
+  have hsepclosure : closure (leftEnergyComponent μ c) ⊆
+      {t : Phase | δ ≤ Real.sqrt (secondCollisionDistanceSq t)} :=
+    hclosed.closure_subset_iff.mpr (by
+      intro t ht
+      exact hsep t ht)
+  let P : Phase → ℝ := fun t =>
+    wNormSq t / 2 + c * zNormSq t - (1 - μ) / 2 +
+      2 * zNormSq t * (t 0 * t 3 - t 1 * t 2) -
+      μ * (t 0 * t 3 + t 1 * t 2)
+  have hPcont : Continuous P := by
+    dsimp [P, wNormSq, zNormSq]
+    fun_prop
+  have hNcont : Continuous (fun t : Phase => μ * zNormSq t) := by
+    dsimp [zNormSq]
+    fun_prop
+  have hImage : (leviCivitaHamiltonian μ c) '' leftEnergyComponent μ c ⊆
+      ({0} : Set ℝ) := by
+    rintro y ⟨t, ht, rfl⟩
+    have hreg : t ∈ regularEnergyLocus μ c :=
+      connectedComponentIn_subset (regularEnergyLocus μ c)
+        (leftCollisionPoint μ) ht
+    simpa only [Set.mem_singleton_iff] using hreg.1
+  intro s hs
+  have hsD : δ ≤ Real.sqrt (secondCollisionDistanceSq s) := hsepclosure hs
+  have hdenne : Real.sqrt (secondCollisionDistanceSq s) ≠ 0 :=
+    ne_of_gt (lt_of_lt_of_le hδ hsD)
+  have hHcont : ContinuousAt (leviCivitaHamiltonian μ c) s := by
+    change ContinuousAt (fun t => P t -
+      μ * zNormSq t / Real.sqrt (secondCollisionDistanceSq t)) s
+    exact hPcont.continuousAt.sub
+      (hNcont.continuousAt.div hdcont.continuousAt hdenne)
+  have hval := mem_closure_image hHcont hs
+  have hzero : leviCivitaHamiltonian μ c s ∈ ({0} : Set ℝ) :=
+    isClosed_singleton.closure_subset (closure_mono hImage hval)
+  simpa only [Set.mem_singleton_iff] using hzero
+
+end
+
+namespace BirkhoffGlobalSection
+
+/-- On the closure of the selected component, the regularized energy equation
+still holds; collision exclusion allows continuity of the Hamiltonian there. -/
+theorem left_component_closure_energy_zero (μ c : ℝ)
+    (hμ0 : 0 < μ) (hμ1 : μ < 1)
+    (hc : belowFirstCriticalValue μ c) :
+    ∀ s ∈ closure (leftEnergyComponent μ c),
+      leviCivitaHamiltonian μ c s = 0 := by
+  first
+  | exact _root_.solution μ c hμ0 hμ1 hc
+  | (apply _root_.solution <;> assumption)
+
+end BirkhoffGlobalSection

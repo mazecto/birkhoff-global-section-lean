@@ -1,0 +1,13 @@
+Birkhoff's retrograde global section in Lean 4
+Copyright 2026 Dhia Eddine Ramdani
+
+The files written by Dhia Eddine Ramdani are licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Files by other people:
+
+- The Def_Schoenflies*.lean files that carry a notice are Copyright (c) 2026 Álvaro Begué, Apache License 2.0.
+- The file for SP4Mission.sphere_simplyConnected is Copyright (c) 2026 Kenta Kitamura, Apache License 2.0, ported from
+  https://github.com/KitaKen1/lean-eval-pi-succ-sphere-n-mulequiv-zmod-two.
+- The other proofs, statements and definitions listed in CREDITS.md under other Prove2Me users come from the public platform
+  https://prove2.me and remain credited to their authors. Those files carry no licence notice, and LICENSE does not claim to
+  license them.
