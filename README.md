@@ -101,7 +101,8 @@ dependencies have no cycle.
 The project is by Dhia Eddine Ramdani (Prove2Me account `Mazecto`). 102 of the 2,102 proofs are by other Prove2Me users, and
 many statements and definitions are too. They are credited in [CREDITS.md](CREDITS.md).
 
-The author's files are under the Apache License 2.0 (`LICENSE`). See [NOTICE](NOTICE) for files by other people.
+The author's files are under the Apache License 2.0 (`LICENSE`), and so is most of the work by other users, under the terms of
+Prove2Me. The licence of some earlier contributions is unconfirmed: see [NOTICE](NOTICE) and [CREDITS.md](CREDITS.md).
 
 ## References
 
