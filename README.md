@@ -32,6 +32,9 @@ the full conjecture, for all mass ratios and all subcritical energies, before th
 - L. Liu and P. A. S. Salomão, *Birkhoff's retrograde orbit conjecture in the planar circular restricted three-body problem*,
   [arXiv:2612.32098](https://arxiv.org/abs/2612.32098), submitted 19 December 2026.
 
+The elliptic-hyperbolic Hamiltonian used here in `Def_BirkhoffGlobalSection_EHSubcritical` comes from an earlier paper of Liu and Salomão,
+[arXiv:2506.17867](https://arxiv.org/abs/2506.17867), Section 9.2.
+
 Both also announce dynamical convexity for all these parameters, which is not proved here in full (see the table below).
 
 ## What the statement says
@@ -99,12 +102,39 @@ Prove2Me. The licence of some earlier contributions is unconfirmed: see [NOTICE]
 
 ## References
 
-- G. D. Birkhoff, *The restricted problem of three bodies*, Rend. Circ. Mat. Palermo 39 (1915).
-- H. Hofer, K. Wysocki, E. Zehnder, *The dynamics on three-dimensional strictly convex energy surfaces*, Ann. of Math. 148 (1998).
-- U. Hryniewicz, *Systems of global surfaces of section for dynamically convex Reeb flows on the 3-sphere*, J. Symplectic Geom. 12 (2014).
+Three-body problem:
+
+- G. D. Birkhoff, *The restricted problem of three bodies*, Rend. Circ. Mat. Palermo 39 (1915), 265–334.
 - P. Albers, J. W. Fish, U. Frauenfelder, H. Hofer, O. van Koert, *Global surfaces of section in the planar restricted 3-body
-  problem*, Arch. Ration. Mech. Anal. 204 (2012).
-- L. Liu, P. A. S. Salomão, *Finite energy foliations in the restricted three-body problem*,
-  [arXiv:2506.17867](https://arxiv.org/abs/2506.17867).
+  problem*, Arch. Ration. Mech. Anal. 204 (2012), 273–284.
 - C. Joung, O. van Koert, *Computational symplectic topology and symmetric orbits in the restricted three-body problem*,
   Nonlinearity 38 (2025), 025015, [arXiv:2407.19159](https://arxiv.org/abs/2407.19159). Source of the coordinates and conventions.
+- L. Liu, P. A. S. Salomão, *Finite energy foliations and global dynamics in the restricted three-body problem*,
+  [arXiv:2506.17867](https://arxiv.org/abs/2506.17867). Source of the elliptic-hyperbolic Hamiltonian (Section 9.2).
+- The two preprints under [Prior work](#prior-work).
+
+Holomorphic curves, Conley–Zehnder indices and global sections:
+
+- H. Hofer, *Pseudoholomorphic curves in symplectizations with applications to the Weinstein conjecture in dimension three*,
+  Invent. Math. 114 (1993), 515–563.
+- H. Hofer, K. Wysocki, E. Zehnder, *Properties of pseudoholomorphic curves in symplectisations*:
+  *I: Asymptotics*, Ann. Inst. H. Poincaré C Anal. Non Linéaire 13 (1996), 337–379;
+  *II: Embedding controls and algebraic invariants*, Geom. Funct. Anal. 5 (1995), 270–328;
+  *III: Fredholm theory*, in Topics in Nonlinear Analysis, Birkhäuser (1999), 381–475.
+- H. Hofer, K. Wysocki, E. Zehnder, *A characterisation of the tight three-sphere*, Duke Math. J. 81 (1995), 159–226, and
+  *A characterization of the tight 3-sphere II*, Comm. Pure Appl. Math. 52 (1999), 1139–1177.
+- H. Hofer, K. Wysocki, E. Zehnder, *The dynamics on three-dimensional strictly convex energy surfaces*, Ann. of Math. 148 (1998).
+- U. Hryniewicz, *Fast finite-energy planes in symplectizations and applications*, Trans. Amer. Math. Soc. 364 (2012), 1859–1931,
+  [arXiv:0812.4076](https://arxiv.org/abs/0812.4076).
+- U. Hryniewicz, *Systems of global surfaces of section for dynamically convex Reeb flows on the 3-sphere*, J. Symplectic Geom. 12
+  (2014), 791–862, [arXiv:1105.2077](https://arxiv.org/abs/1105.2077).
+- J. Gutt, *Generalized Conley–Zehnder index*, Ann. Fac. Sci. Toulouse Math. 23 (2014), 907–932,
+  [arXiv:1307.7239](https://arxiv.org/abs/1307.7239).
+- C. Wendl, *Lectures on symplectic field theory*, [arXiv:1612.01009](https://arxiv.org/abs/1612.01009).
+- D. McDuff, D. Salamon, *J-holomorphic curves and symplectic topology*, Amer. Math. Soc. Colloquium Publications 52.
+
+Analysis: E. M. Stein, *Singular integrals and differentiability properties of functions*, Princeton Univ. Press; D. Gilbarg,
+N. S. Trudinger, *Elliptic partial differential equations of second order*, Springer; L. C. Evans, *Partial differential equations*,
+Amer. Math. Soc.
+
+This list covers the main sources. The page of each theorem on Prove2Me names its own; the ids are in `provenance.csv`.
