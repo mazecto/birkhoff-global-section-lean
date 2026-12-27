@@ -32,10 +32,10 @@ the full conjecture, for all mass ratios and all subcritical energies, before th
 - L. Liu and P. A. S. Salomão, *Birkhoff's retrograde orbit conjecture in the planar circular restricted three-body problem*,
   [arXiv:2612.32098](https://arxiv.org/abs/2612.32098), submitted 19 December 2026.
 
+Both also announce dynamical convexity for all these parameters, which is not proved here in full (see the table below).
+
 The elliptic-hyperbolic Hamiltonian used here in `Def_BirkhoffGlobalSection_EHSubcritical` comes from an earlier paper of Liu and Salomão,
 [arXiv:2506.17867](https://arxiv.org/abs/2506.17867), Section 9.2.
-
-Both also announce dynamical convexity for all these parameters, which is not proved here in full (see the table below).
 
 ## What the statement says
 
